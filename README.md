@@ -1,11 +1,19 @@
-# Landing Page Project
-Dynamically written landing page as part of the Udacity Front End Nanodegree program.
+<div align="center">
 
-Included functionality:
-on click smooth scroll to specific section
-on scroll highlighted menu items
-html elements dynamically written through js
+# Landing Page  Udacity
 
-This landing page serves only educational purpose.
+A  simple landing page project created for the Udacity Frontend Nanodegree Program
 
-Project can be found on this link: https://senik456.github.io/Landing-Page--UDACITY/
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+
+</div>
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/stussysenik/Landing-Page--UDACITY.git
+cd Landing-Page--UDACITY
+```
