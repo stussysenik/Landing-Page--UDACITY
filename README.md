@@ -17,3 +17,8 @@ A  simple landing page project created for the Udacity Frontend Nanodegree Progr
 git clone https://github.com/stussysenik/Landing-Page--UDACITY.git
 cd Landing-Page--UDACITY
 ```
+
+## Documentation & Proof
+- Project narrative: [docs/PROJECT_NARRATIVE.md](docs/PROJECT_NARRATIVE.md)
+- CI guard: [.github/workflows/documentation-proof.yml](.github/workflows/documentation-proof.yml)
+- This project documentation emphasizes user journey, design methodology, progress, tech stack, key concepts, and implementation evidence.
