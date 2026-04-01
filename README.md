@@ -2,6 +2,9 @@
 
 # Landing Page  Udacity
 
+![Demo](demo.gif)
+
+
 A  simple landing page project created for the Udacity Frontend Nanodegree Program
 
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
